@@ -23,6 +23,8 @@ FormulaKit is a production-ready, open-source library designed to bring professi
 *   **Zero Config**: Uses `KaTeX` for rendering.
 
 ---
+<img width="1920" height="1067" alt="screencapture-localhost-3000-2025-11-20-17_45_35" src="https://github.com/user-attachments/assets/aba8f55a-5cae-4066-a5d1-4b3a464a213e" />
+
 
 ## 📦 1. Web Integration (NPM)
 
